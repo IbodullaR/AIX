@@ -1,0 +1,45 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IDE
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Application specific
+src/main/resources/application.properties
+!src/main/resources/application.properties.example
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+
+# Test files (keep manual tests but ignore generated ones)
+*.class
+*.jar
+*.war
+
+# ZIP files
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Node modules (if any)
+node_modules/

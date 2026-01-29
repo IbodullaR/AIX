@@ -1,0 +1,316 @@
+[
+  {
+    "slug": "sum-of-array",
+    "title": "Massiv elementlari yig'indisi",
+    "difficulty": "BASIC",
+    "categories": ["array", "math"],
+    "tags": ["algorithms", "array", "sum"],
+    "description": "Berilgan massivdagi barcha elementlarning yig'indisini hisoblang.",
+    "descriptionHtml": "<p>Berilgan massivdagi barcha elementlarning yig'indisini hisoblang.</p>",
+    "examples": [
+      {
+        "caseNumber": "1",
+        "input": "nums = [1, 2, 3, 4, 5]",
+        "target": null,
+        "output": "15",
+        "explanation": "1 + 2 + 3 + 4 + 5 = 15"
+      },
+      {
+        "caseNumber": "2",
+        "input": "nums = [10, -5, 3]",
+        "target": null,
+        "output": "8",
+        "explanation": "10 + (-5) + 3 = 8"
+      }
+    ],
+    "constraints": [
+      "1 <= nums.length <= 1000",
+      "-1000 <= nums[i] <= 1000"
+    ],
+    "hints": [
+      "For loop yoki sum() funksiyasidan foydalaning",
+      "Barcha elementlarni ketma-ket qo'shing"
+    ],
+    "codeTemplates": {
+      "java": "class Solution {\n    public int arraySum(int[] nums) {\n        \n    }\n}",
+      "python": "class Solution:\n    def array_sum(self, nums: List[int]) -> int:\n        ",
+      "javascript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar arraySum = function(nums) {\n    \n};",
+      "cpp": "class Solution {\npublic:\n    int arraySum(vector<int>& nums) {\n        \n    }\n};"
+    },
+    "testCases": [
+      {
+        "input": "[1, 2, 3, 4, 5]",
+        "expectedOutput": "15",
+        "isHidden": false,
+        "timeLimitMs": 1000
+      },
+      {
+        "input": "[10, -5, 3]",
+        "expectedOutput": "8",
+        "isHidden": false,
+        "timeLimitMs": 1000
+      },
+      {
+        "input": "[-1, -2, -3]",
+        "expectedOutput": "-6",
+        "isHidden": true,
+        "timeLimitMs": 1000
+      }
+    ],
+    "relatedProblems": [],
+    "companies": ["Google", "Microsoft"],
+    "frequency": 0.90,
+    "isPremium": false
+  },
+  {
+    "slug": "reverse-string",
+    "title": "Stringni teskari aylantirish",
+    "difficulty": "BASIC",
+    "categories": ["string", "basic"],
+    "tags": ["algorithms", "string", "reverse"],
+    "description": "Berilgan stringni teskari aylantiring.",
+    "descriptionHtml": "<p>Berilgan stringni teskari aylantiring.</p>",
+    "examples": [
+      {
+        "caseNumber": "1",
+        "input": "s = \"hello\"",
+        "target": null,
+        "output": "\"olleh\"",
+        "explanation": "\"hello\" ni teskari aylantirsak \"olleh\" bo'ladi"
+      },
+      {
+        "caseNumber": "2",
+        "input": "s = \"world\"",
+        "target": null,
+        "output": "\"dlrow\"",
+        "explanation": "\"world\" ni teskari aylantirsak \"dlrow\" bo'ladi"
+      }
+    ],
+    "constraints": [
+      "1 <= s.length <= 1000",
+      "s faqat kichik harflardan iborat"
+    ],
+    "hints": [
+      "String slicing yoki reverse() funksiyasidan foydalaning",
+      "Oxiridan boshlab belgilarni oling"
+    ],
+    "codeTemplates": {
+      "java": "class Solution {\n    public String reverseString(String s) {\n        \n    }\n}",
+      "python": "class Solution:\n    def reverse_string(self, s: str) -> str:\n        ",
+      "javascript": "/**\n * @param {string} s\n * @return {string}\n */\nvar reverseString = function(s) {\n    \n};",
+      "cpp": "class Solution {\npublic:\n    string reverseString(string s) {\n        \n    }\n};"
+    },
+    "testCases": [
+      {
+        "input": "\"hello\"",
+        "expectedOutput": "olleh",
+        "isHidden": false,
+        "timeLimitMs": 1000
+      },
+      {
+        "input": "\"world\"",
+        "expectedOutput": "dlrow",
+        "isHidden": false,
+        "timeLimitMs": 1000
+      },
+      {
+        "input": "\"a\"",
+        "expectedOutput": "a",
+        "isHidden": true,
+        "timeLimitMs": 1000
+      }
+    ],
+    "relatedProblems": [],
+    "companies": ["Amazon", "Facebook"],
+    "frequency": 0.85,
+    "isPremium": false
+  },
+  {
+    "slug": "find-minimum",
+    "title": "Massivdagi eng kichik element",
+    "difficulty": "BASIC",
+    "categories": ["array", "math"],
+    "tags": ["algorithms", "array", "minimum"],
+    "description": "Berilgan massivdagi eng kichik elementni toping.",
+    "descriptionHtml": "<p>Berilgan massivdagi eng kichik elementni toping.</p>",
+    "examples": [
+      {
+        "caseNumber": "1",
+        "input": "nums = [3, 1, 4, 1, 5]",
+        "target": null,
+        "output": "1",
+        "explanation": "Massivdagi eng kichik element 1"
+      },
+      {
+        "caseNumber": "2",
+        "input": "nums = [10, 20, 5, 8]",
+        "target": null,
+        "output": "5",
+        "explanation": "Massivdagi eng kichik element 5"
+      }
+    ],
+    "constraints": [
+      "1 <= nums.length <= 1000",
+      "-1000 <= nums[i] <= 1000"
+    ],
+    "hints": [
+      "min() funksiyasidan foydalaning",
+      "Yoki for loop bilan barcha elementlarni solishtiring"
+    ],
+    "codeTemplates": {
+      "java": "class Solution {\n    public int findMin(int[] nums) {\n        \n    }\n}",
+      "python": "class Solution:\n    def find_min(self, nums: List[int]) -> int:\n        ",
+      "javascript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar findMin = function(nums) {\n    \n};",
+      "cpp": "class Solution {\npublic:\n    int findMin(vector<int>& nums) {\n        \n    }\n};"
+    },
+    "testCases": [
+      {
+        "input": "[3, 1, 4, 1, 5]",
+        "expectedOutput": "1",
+        "isHidden": false,
+        "timeLimitMs": 1000
+      },
+      {
+        "input": "[10, 20, 5, 8]",
+        "expectedOutput": "5",
+        "isHidden": false,
+        "timeLimitMs": 1000
+      },
+      {
+        "input": "[-5, -10, -1]",
+        "expectedOutput": "-10",
+        "isHidden": true,
+        "timeLimitMs": 1000
+      }
+    ],
+    "relatedProblems": [],
+    "companies": ["Microsoft", "Apple"],
+    "frequency": 0.80,
+    "isPremium": false
+  },
+  {
+    "slug": "count-vowels",
+    "title": "Unli harflar sonini hisoblash",
+    "difficulty": "BASIC",
+    "categories": ["string", "counting"],
+    "tags": ["algorithms", "string", "vowels"],
+    "description": "Berilgan stringdagi unli harflar (a, e, i, o, u) sonini hisoblang.",
+    "descriptionHtml": "<p>Berilgan stringdagi unli harflar (a, e, i, o, u) sonini hisoblang.</p>",
+    "examples": [
+      {
+        "caseNumber": "1",
+        "input": "s = \"hello\"",
+        "target": null,
+        "output": "2",
+        "explanation": "\"hello\" da 'e' va 'o' unli harflari bor"
+      },
+      {
+        "caseNumber": "2",
+        "input": "s = \"programming\"",
+        "target": null,
+        "output": "3",
+        "explanation": "\"programming\" da 'o', 'a', 'i' unli harflari bor"
+      }
+    ],
+    "constraints": [
+      "1 <= s.length <= 1000",
+      "s faqat kichik harflardan iborat"
+    ],
+    "hints": [
+      "Har bir belgini tekshiring",
+      "Unli harflar: a, e, i, o, u"
+    ],
+    "codeTemplates": {
+      "java": "class Solution {\n    public int countVowels(String s) {\n        \n    }\n}",
+      "python": "class Solution:\n    def count_vowels(self, s: str) -> int:\n        ",
+      "javascript": "/**\n * @param {string} s\n * @return {number}\n */\nvar countVowels = function(s) {\n    \n};",
+      "cpp": "class Solution {\npublic:\n    int countVowels(string s) {\n        \n    }\n};"
+    },
+    "testCases": [
+      {
+        "input": "\"hello\"",
+        "expectedOutput": "2",
+        "isHidden": false,
+        "timeLimitMs": 1000
+      },
+      {
+        "input": "\"programming\"",
+        "expectedOutput": "3",
+        "isHidden": false,
+        "timeLimitMs": 1000
+      },
+      {
+        "input": "\"xyz\"",
+        "expectedOutput": "0",
+        "isHidden": true,
+        "timeLimitMs": 1000
+      }
+    ],
+    "relatedProblems": [],
+    "companies": ["Google", "Amazon"],
+    "frequency": 0.75,
+    "isPremium": false
+  },
+  {
+    "slug": "factorial",
+    "title": "Faktorial hisoblash",
+    "difficulty": "BASIC",
+    "categories": ["math", "recursion"],
+    "tags": ["algorithms", "math", "factorial"],
+    "description": "Berilgan musbat butun sonning faktorialini hisoblang.",
+    "descriptionHtml": "<p>Berilgan musbat butun sonning faktorialini hisoblang. n! = n × (n-1) × (n-2) × ... × 1</p>",
+    "examples": [
+      {
+        "caseNumber": "1",
+        "input": "n = 5",
+        "target": null,
+        "output": "120",
+        "explanation": "5! = 5 × 4 × 3 × 2 × 1 = 120"
+      },
+      {
+        "caseNumber": "2",
+        "input": "n = 3",
+        "target": null,
+        "output": "6",
+        "explanation": "3! = 3 × 2 × 1 = 6"
+      }
+    ],
+    "constraints": [
+      "0 <= n <= 12"
+    ],
+    "hints": [
+      "0! = 1 ekanligini unutmang",
+      "For loop yoki recursion ishlatishingiz mumkin"
+    ],
+    "codeTemplates": {
+      "java": "class Solution {\n    public long factorial(int n) {\n        \n    }\n}",
+      "python": "class Solution:\n    def factorial(self, n: int) -> int:\n        ",
+      "javascript": "/**\n * @param {number} n\n * @return {number}\n */\nvar factorial = function(n) {\n    \n};",
+      "cpp": "class Solution {\npublic:\n    long long factorial(int n) {\n        \n    }\n};"
+    },
+    "testCases": [
+      {
+        "input": "5",
+        "expectedOutput": "120",
+        "isHidden": false,
+        "timeLimitMs": 1000
+      },
+      {
+        "input": "3",
+        "expectedOutput": "6",
+        "isHidden": false,
+        "timeLimitMs": 1000
+      },
+      {
+        "input": "0",
+        "expectedOutput": "1",
+        "isHidden": true,
+        "timeLimitMs": 1000
+      }
+    ],
+    "relatedProblems": [],
+    "companies": ["Microsoft", "Facebook"],
+    "frequency": 0.70,
+    "isPremium": false
+  }
+]

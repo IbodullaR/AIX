@@ -1,0 +1,295 @@
+[
+  {
+    "slug": "hello-world",
+    "title": "Hello World",
+    "difficulty": "BEGINNER",
+    "categories": ["basic", "output"],
+    "tags": ["algorithms", "basic", "output"],
+    "description": "\"Hello, World!\" matnini chop eting.",
+    "descriptionHtml": "<p>\"Hello, World!\" matnini chop eting.</p>",
+    "examples": [
+      {
+        "caseNumber": "1",
+        "input": "",
+        "target": null,
+        "output": "Hello, World!",
+        "explanation": "Faqat \"Hello, World!\" matnini chiqarish kerak."
+      }
+    ],
+    "constraints": [
+      "Hech qanday kirish parametri yo'q",
+      "Faqat \"Hello, World!\" matnini chiqaring"
+    ],
+    "hints": [
+      "Ko'pchilik dasturlash tillarida print yoki console.log ishlatiladi",
+      "Matnni qo'shtirnoq ichida yozing"
+    ],
+    "codeTemplates": {
+      "java": "class Solution {\n    public String helloWorld() {\n        \n    }\n}",
+      "python": "class Solution:\n    def hello_world(self) -> str:\n        ",
+      "javascript": "/**\n * @return {string}\n */\nvar helloWorld = function() {\n    \n};",
+      "cpp": "class Solution {\npublic:\n    string helloWorld() {\n        \n    }\n};"
+    },
+    "testCases": [
+      {
+        "input": "",
+        "expectedOutput": "Hello, World!",
+        "isHidden": false,
+        "timeLimitMs": 1000
+      }
+    ],
+    "relatedProblems": [],
+    "companies": ["Google", "Microsoft", "Apple"],
+    "frequency": 1.0,
+    "isPremium": false
+  },
+  {
+    "slug": "add-two-numbers",
+    "title": "Ikkita sonni qo'shish",
+    "difficulty": "BEGINNER",
+    "categories": ["math", "basic"],
+    "tags": ["algorithms", "math", "addition"],
+    "description": "Ikkita butun sonning yig'indisini hisoblang.",
+    "descriptionHtml": "<p>Ikkita butun sonning yig'indisini hisoblang.</p>",
+    "examples": [
+      {
+        "caseNumber": "1",
+        "input": "a = 2, b = 3",
+        "target": null,
+        "output": "5",
+        "explanation": "2 + 3 = 5"
+      },
+      {
+        "caseNumber": "2",
+        "input": "a = 0, b = 0",
+        "target": null,
+        "output": "0",
+        "explanation": "0 + 0 = 0"
+      }
+    ],
+    "constraints": [
+      "-1000 <= a, b <= 1000"
+    ],
+    "hints": [
+      "Oddiy qo'shish amalini bajaring",
+      "a + b formulasidan foydalaning"
+    ],
+    "codeTemplates": {
+      "java": "class Solution {\n    public int addTwoNumbers(int a, int b) {\n        \n    }\n}",
+      "python": "class Solution:\n    def add_two_numbers(self, a: int, b: int) -> int:\n        ",
+      "javascript": "/**\n * @param {number} a\n * @param {number} b\n * @return {number}\n */\nvar addTwoNumbers = function(a, b) {\n    \n};",
+      "cpp": "class Solution {\npublic:\n    int addTwoNumbers(int a, int b) {\n        \n    }\n};"
+    },
+    "testCases": [
+      {
+        "input": "2 3",
+        "expectedOutput": "5",
+        "isHidden": false,
+        "timeLimitMs": 1000
+      },
+      {
+        "input": "0 0",
+        "expectedOutput": "0",
+        "isHidden": false,
+        "timeLimitMs": 1000
+      },
+      {
+        "input": "-5 10",
+        "expectedOutput": "5",
+        "isHidden": true,
+        "timeLimitMs": 1000
+      }
+    ],
+    "relatedProblems": [],
+    "companies": ["Microsoft", "Google"],
+    "frequency": 0.95,
+    "isPremium": false
+  },
+  {
+    "slug": "find-maximum",
+    "title": "Eng katta sonni topish",
+    "difficulty": "BEGINNER",
+    "categories": ["array", "math"],
+    "tags": ["algorithms", "array", "maximum"],
+    "description": "Berilgan massivdagi eng katta elementni toping.",
+    "descriptionHtml": "<p>Berilgan massivdagi eng katta elementni toping.</p>",
+    "examples": [
+      {
+        "caseNumber": "1",
+        "input": "nums = [1, 3, 2, 5, 4]",
+        "target": null,
+        "output": "5",
+        "explanation": "Massivdagi eng katta element 5"
+      },
+      {
+        "caseNumber": "2",
+        "input": "nums = [-1, -5, -2]",
+        "target": null,
+        "output": "-1",
+        "explanation": "Massivdagi eng katta element -1"
+      }
+    ],
+    "constraints": [
+      "1 <= nums.length <= 1000",
+      "-1000 <= nums[i] <= 1000"
+    ],
+    "hints": [
+      "max() funksiyasidan foydalaning",
+      "Yoki for loop bilan barcha elementlarni solishtiring"
+    ],
+    "codeTemplates": {
+      "java": "class Solution {\n    public int findMax(int[] nums) {\n        \n    }\n}",
+      "python": "class Solution:\n    def find_max(self, nums: List[int]) -> int:\n        ",
+      "javascript": "/**\n * @param {number[]} nums\n * @return {number}\n */\nvar findMax = function(nums) {\n    \n};",
+      "cpp": "class Solution {\npublic:\n    int findMax(vector<int>& nums) {\n        \n    }\n};"
+    },
+    "testCases": [
+      {
+        "input": "[1, 3, 2, 5, 4]",
+        "expectedOutput": "5",
+        "isHidden": false,
+        "timeLimitMs": 1000
+      },
+      {
+        "input": "[-1, -5, -2]",
+        "expectedOutput": "-1",
+        "isHidden": false,
+        "timeLimitMs": 1000
+      },
+      {
+        "input": "[100]",
+        "expectedOutput": "100",
+        "isHidden": true,
+        "timeLimitMs": 1000
+      }
+    ],
+    "relatedProblems": [],
+    "companies": ["Apple", "Amazon"],
+    "frequency": 0.90,
+    "isPremium": false
+  },
+  {
+    "slug": "even-or-odd",
+    "title": "Juft yoki toq",
+    "difficulty": "BEGINNER",
+    "categories": ["math", "basic"],
+    "tags": ["algorithms", "math", "modulo"],
+    "description": "Berilgan sonning juft yoki toq ekanligini aniqlang.",
+    "descriptionHtml": "<p>Berilgan sonning juft yoki toq ekanligini aniqlang.</p>",
+    "examples": [
+      {
+        "caseNumber": "1",
+        "input": "n = 4",
+        "target": null,
+        "output": "true",
+        "explanation": "4 juft son, shuning uchun true"
+      },
+      {
+        "caseNumber": "2",
+        "input": "n = 7",
+        "target": null,
+        "output": "false",
+        "explanation": "7 toq son, shuning uchun false"
+      }
+    ],
+    "constraints": [
+      "-1000 <= n <= 1000"
+    ],
+    "hints": [
+      "Modulo (%) operatoridan foydalaning",
+      "Juft sonlar 2 ga bo'linadi"
+    ],
+    "codeTemplates": {
+      "java": "class Solution {\n    public boolean isEven(int num) {\n        \n    }\n}",
+      "python": "class Solution:\n    def is_even(self, num: int) -> bool:\n        ",
+      "javascript": "/**\n * @param {number} num\n * @return {boolean}\n */\nvar isEven = function(num) {\n    \n};",
+      "cpp": "class Solution {\npublic:\n    bool isEven(int num) {\n        \n    }\n};"
+    },
+    "testCases": [
+      {
+        "input": "4",
+        "expectedOutput": "true",
+        "isHidden": false,
+        "timeLimitMs": 1000
+      },
+      {
+        "input": "7",
+        "expectedOutput": "false",
+        "isHidden": false,
+        "timeLimitMs": 1000
+      },
+      {
+        "input": "0",
+        "expectedOutput": "true",
+        "isHidden": true,
+        "timeLimitMs": 1000
+      }
+    ],
+    "relatedProblems": [],
+    "companies": ["Facebook", "Microsoft"],
+    "frequency": 0.85,
+    "isPremium": false
+  },
+  {
+    "slug": "count-digits",
+    "title": "Raqamlar sonini hisoblash",
+    "difficulty": "BEGINNER",
+    "categories": ["math", "string"],
+    "tags": ["algorithms", "math", "digits"],
+    "description": "Berilgan musbat butun sondagi raqamlar sonini hisoblang.",
+    "descriptionHtml": "<p>Berilgan musbat butun sondagi raqamlar sonini hisoblang.</p>",
+    "examples": [
+      {
+        "caseNumber": "1",
+        "input": "n = 12345",
+        "target": null,
+        "output": "5",
+        "explanation": "12345 da 5 ta raqam bor"
+      },
+      {
+        "caseNumber": "2",
+        "input": "n = 7",
+        "target": null,
+        "output": "1",
+        "explanation": "7 da 1 ta raqam bor"
+      }
+    ],
+    "constraints": [
+      "1 <= n <= 10^9"
+    ],
+    "hints": [
+      "Sonni stringga aylantiring va uzunligini oling",
+      "Yoki 10 ga bo'lib raqamlar sonini hisoblang"
+    ],
+    "codeTemplates": {
+      "java": "class Solution {\n    public int countDigits(int num) {\n        \n    }\n}",
+      "python": "class Solution:\n    def count_digits(self, num: int) -> int:\n        ",
+      "javascript": "/**\n * @param {number} num\n * @return {number}\n */\nvar countDigits = function(num) {\n    \n};",
+      "cpp": "class Solution {\npublic:\n    int countDigits(int num) {\n        \n    }\n};"
+    },
+    "testCases": [
+      {
+        "input": "12345",
+        "expectedOutput": "5",
+        "isHidden": false,
+        "timeLimitMs": 1000
+      },
+      {
+        "input": "7",
+        "expectedOutput": "1",
+        "isHidden": false,
+        "timeLimitMs": 1000
+      },
+      {
+        "input": "1000000000",
+        "expectedOutput": "10",
+        "isHidden": true,
+        "timeLimitMs": 1000
+      }
+    ],
+    "relatedProblems": [],
+    "companies": ["Google", "Apple"],
+    "frequency": 0.80,
+    "isPremium": false
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "sum-of-two-numbers-final",
+    "title": "Ikki sonning yig'indisi",
+    "difficulty": "EASY",
+    "categories": ["math", "basic"],
+    "tags": ["algorithms", "math", "basic"],
+    "description": "Berilgan ikkita butun son a va b uchun ularning yig'indisini hisoblang.",
+    "descriptionHtml": "<p>Berilgan ikkita butun son <code>a</code> va <code>b</code> uchun ularning yig'indisini hisoblang.</p>",
+    "examples": [
+      {
+        "caseNumber": "1",
+        "input": "a = 5, b = 3", 
+        "target": null, 
+        "output": "8", 
+        "explanation": "5 + 3 = 8"
+      }
+    ],
+    "constraints": [
+      "-10^9 <= a, b <= 10^9"
+    ],
+    "hints": [
+      "Oddiy qo'shish amalini bajaring"
+    ],
+    "codeTemplates": {
+      "java": "class Solution {\n    public int sum(int a, int b) {\n        \n    }\n}",
+      "python": "class Solution:\n    def sum(self, a: int, b: int) -> int:\n        ",
+      "javascript": "/**\n * @param {number} a\n * @param {number} b\n * @return {number}\n */\nvar sum = function(a, b) {\n    \n};",
+      "cpp": "class Solution {\npublic:\n    int sum(int a, int b) {\n        \n    }\n};"
+    },
+    "testCases": [
+      {
+        "input": "5 3",
+        "expectedOutput": "8",
+        "isHidden": false,
+        "timeLimitMs": 1000
+      }
+    ],
+    "relatedProblems": [],
+    "companies": ["Google", "Microsoft"],
+    "frequency": 0.95,
+    "isPremium": false
+  }
+]
